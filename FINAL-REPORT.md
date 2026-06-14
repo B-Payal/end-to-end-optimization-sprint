@@ -233,11 +233,6 @@ The optimized backend was tested using **Artillery** with the following configur
 
 The implemented optimizations successfully reduced database queries and payload size and improved overall API efficiency. However, the load test indicates that the current local deployment reaches its performance limits under sustained concurrent traffic, highlighting opportunities for further scalability improvements.
 
-
-# Deployment URL
-
-*(Add your deployed frontend/backend URL here.)*
-
 ---
 
 # Conclusion
